@@ -1,0 +1,40 @@
++:root {
+  color-scheme: light;
+  --background: #f4f8fa;
+  --paper: #fff;
+  --ink: #142a37;
+  --muted: #435c6b;
+  --accent: #075b76;
+  --line: #cbd9e1;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--background); color: var(--ink); line-height: 1.65; }
+a { color: var(--accent); text-underline-offset: .2em; overflow-wrap: anywhere; }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+.frame { max-width: 69rem; margin-inline: auto; padding-inline: clamp(1.125rem, 4vw, 3rem); }
+.masthead { border-block-start: .35rem solid var(--accent); background: var(--paper); }
+.topline { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: .6rem 1.25rem; padding-block: 1rem; }
+.product { font-weight: 700; }
+.languages { display: flex; flex-wrap: wrap; gap: .5rem; }
+.languages a { padding: .35rem .75rem; min-height: 44px; display: inline-flex; align-items: center; border: 1px solid var(--line); border-radius: .35rem; }
+.languages [aria-current] { background: var(--ink); border-color: var(--ink); color: white; text-decoration: none; }
+.heading { border-block-start: 1px solid var(--line); padding-block: clamp(2rem, 6vw, 4.5rem); }
+h1, h2 { line-height: 1.16; }
+h1 { margin: 0; font-size: clamp(2rem, 6vw, 4rem); letter-spacing: -.045em; }
+.date { margin: .8rem 0 0; color: var(--muted); }
+.layout { display: grid; grid-template-columns: minmax(0, 1fr); gap: 2rem; padding-block: 2rem 4rem; }
+.contents { align-self: start; border-inline-start: 2px solid var(--line); padding-inline-start: 1rem; }
+.contents p { font-weight: 700; margin: 0; }
+.contents ol { margin: .5rem 0 0; padding-inline-start: 1.15rem; }
+.contents li + li { margin-block-start: .35rem; }
+.policy { max-width: 69ch; }
+.policy section { padding-block: 1.5rem; border-block-start: 1px solid var(--line); scroll-margin: 1rem; }
+.policy h2 { font-size: clamp(1.2rem, 3vw, 1.6rem); margin: 0 0 .75rem; letter-spacing: -.015em; }
+.policy p { margin: .65rem 0 0; }
+.resources { margin: .55rem 0 0; padding-inline-start: 1.15rem; }
+.skip { position: absolute; transform: translateY(-200%); background: var(--paper); padding: .5rem; }
+.skip:focus { transform: none; z-index: 1; }
+@media (min-width: 51rem) {
+  .layout { grid-template-columns: 13rem minmax(0, 1fr); gap: clamp(2rem, 5vw, 4rem); }
+}
