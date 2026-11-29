@@ -24,7 +24,7 @@
       </div>
       <div class="heading">
         <h1>Privacy Policy</h1>
-        <p class="date"><time datetime="2026-11-28">Last updated: 28 November 2026</time></p>
+        <p class="date"><time datetime="2026-11-29">Last updated: 29 November 2026</time></p>
       </div>
     </div>
   </header>
@@ -46,9 +46,9 @@
 <p><a href="mailto:ivandefelice05@gmail.com">ivandefelice05@gmail.com</a></p>
 </section>
 <section id="game-data"><h2>Game data and permissions</h2>
-<p>The game works offline and requires no account or sign-in. Conversations, calls, contacts, photos, documents and profiles on the virtual phone are fictional and bundled with the app. The app does not access your address book, location, camera, microphone, texts, calls or personal files.</p>
+<p>Chapter 1 works offline and requires no account or sign-in. Conversations, calls, contacts, photos, documents and profiles on the virtual phone are fictional and bundled with the app. The app does not access your address book, location, camera, microphone, texts, calls or personal files.</p>
 <p>The app’s private database stores progress, evidence viewed or recovered, deductions, saved fictional content, and preferences for theme, sound, vibration and motion. Internal builds may also store a simulated unlock. This data is used to resume the game and apply your settings. The game does not send it to Ivan De Felice. It contains no ads, analytics, profiling or advertising trackers.</p>
-<p>The game uses Flutter and Android components for local features, including SQLite storage and playback of bundled audio and video. The system browser opens this policy online when you choose to do so. The standard build without Billing does not request internet permission. The Google Play preview and development builds declare it for Billing and Flutter tooling respectively.</p>
+<p>The game uses Flutter and Android components for local features, including SQLite storage and playback of bundled audio and video. The system browser opens this policy online when you choose to do so. The standard build without Billing does not request internet permission. The Google Play preview, commercial and development builds declare internet permission for store checks, purchases and Premium downloads, and Flutter tooling, respectively.</p>
 </section>
 <section id="retention"><h2>Retention, backups and deletion</h2>
 <p>Android keeps app files in private app storage. Saves and preferences stay in your installation until you clear app data or uninstall. To delete them, go to Android Settings → Apps → Hidden Truth → Storage → Clear data or Clear storage. This deletes your local game progress.</p>
@@ -68,8 +68,12 @@
 <li><a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub General Privacy Statement</a></li></ul>
 </section>
 <section id="purchases"><h2>In-app purchases</h2>
-<p>The planned model offers Chapter 1 for free and Chapters 2 and 3 together as a one-time purchase. The builds distributed so far do not process payments or download Premium content. Narrative test builds include chapter access at no charge.</p>
-<p>The Android build dedicated to Google Play checks includes Google Play Billing. When you select Verifica Google Play in settings, the app asks the store for the product price and whether the active Play account has an active or pending purchase for that product. Google handles these requests under its own terms and privacy policy. The app displays the result without saving purchase history, sending purchase tokens to the developer, charging you, or unlocking chapters. We will update this notice before enabling purchases, server verification, restore, or Premium downloads.</p>
+<p>Chapter 1 is free. In the commercial build, Chapters 2 and 3 are sold together as a single purchase through Google Play, without a subscription, advertising or a game account. The narrative test build includes all chapters free of charge. The store preview shows the price and status reported by Play. The commercial features operate once the service and product are enabled.</p>
+<p>Google handles payment, receipts, purchase history and your Play account. The game does not receive card details or your Google Account email. When you get, restore or renew access, the app sends the Play purchase token and a random installation identifier to the Worker over HTTPS. The service verifies the product and its status with Google, receives change notifications and can acknowledge the purchase. This is necessary to fulfil the purchase and deliver the content (GDPR Article 6(1)(b)) and serves the legitimate interests of preventing abuse and reconciling revocations (Article 6(1)(f)). The signed licence includes the installation identifier. For review, the service receives a dedicated code or the resulting licence.</p>
+<p>After the initial download, a purchase licence allows 30 days offline plus a seven-day grace period. The app can renew the licence at no charge when online. The licence, pack and installation identifier stay in private app storage excluded from game backups. Clearing app data or uninstalling removes them. This does not change the purchase held by Google.</p>
+<p>Cloudflare hosts the Worker, the private R2 content storage and the D1 database. The service does not store raw Play tokens, game progress or your Google Account email. The database retains the purchase hash and state for 180 days after the last recorded verification, technical notification identifiers until scheduled cleanup, and usage and security counters for around two months. Reviewer codes are stored as hashes while needed. Cloudflare processes IP addresses and technical data for routing, service operation and abuse protection. Use the privacy contact for access or deletion requests. Provide only necessary order references and keep tokens and credentials private.</p>
+<ul class="resources"><li><a href="https://policies.google.com/privacy?hl=en">Google Privacy Policy</a></li>
+<li><a href="https://www.cloudflare.com/privacypolicy/">Cloudflare Privacy Policy</a></li></ul>
 </section>
 <section id="children"><h2>Children</h2>
 <p>The game does not ask for age, date of birth or a personal profile. If you are a parent or guardian and believe a child’s personal data was sent to support, use the privacy contact to ask for a review or deletion.</p>

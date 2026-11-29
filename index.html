@@ -24,7 +24,7 @@
       </div>
       <div class="heading">
         <h1>Norme sulla privacy</h1>
-        <p class="date"><time datetime="2026-11-28">Ultimo aggiornamento: 28 novembre 2026</time></p>
+        <p class="date"><time datetime="2026-11-29">Ultimo aggiornamento: 29 novembre 2026</time></p>
       </div>
     </div>
   </header>
@@ -46,9 +46,9 @@
 <p><a href="mailto:ivandefelice05@gmail.com">ivandefelice05@gmail.com</a></p>
 </section>
 <section id="game-data"><h2>Dati di gioco e permessi</h2>
-<p>Il gioco funziona offline, senza account o login. Conversazioni, chiamate, contatti, foto, documenti e profili del telefono virtuale sono elementi di finzione inclusi nell’app. L’app non accede alla tua rubrica, alla posizione, alla fotocamera, al microfono, agli SMS, alle chiamate o ai file personali.</p>
+<p>Il capitolo 1 funziona offline, senza account o login. Conversazioni, chiamate, contatti, foto, documenti e profili del telefono virtuale sono elementi di finzione inclusi nell’app. L’app non accede alla tua rubrica, alla posizione, alla fotocamera, al microfono, agli SMS, alle chiamate o ai file personali.</p>
 <p>Nel database privato dell’app restano la progressione, le fonti consultate o recuperate, le deduzioni, i contenuti fittizi salvati e le preferenze per tema, audio, vibrazione e animazioni. Le build interne possono anche conservare lo sblocco simulato. Questi dati servono a riprendere la partita e applicare le impostazioni. Il gioco non li invia a Ivan De Felice. Non contiene pubblicità, analytics, profilazione o tracciamento pubblicitario.</p>
-<p>Il gioco usa componenti Flutter e Android per funzioni locali, tra cui SQLite e riproduzione di audio e video inclusi nell’app. Il browser di sistema apre questa informativa online quando lo scegli. La build standard senza Billing non richiede il permesso Internet. La build di verifica Google Play e le build di sviluppo lo dichiarano rispettivamente per Billing e per gli strumenti Flutter.</p>
+<p>Il gioco usa componenti Flutter e Android per funzioni locali, tra cui SQLite e riproduzione di audio e video inclusi nell’app. Il browser di sistema apre questa informativa online quando lo scegli. La build standard senza Billing non richiede il permesso Internet. La build di verifica Google Play, la build commerciale e le build di sviluppo dichiarano il permesso Internet rispettivamente per la verifica nello store, per acquisti e download Premium, e per gli strumenti Flutter.</p>
 </section>
 <section id="retention"><h2>Conservazione, backup e cancellazione</h2>
 <p>Android isola i file nella memoria privata dell’app. I salvataggi e le preferenze rimangono nella tua installazione finché non cancelli i dati o disinstalli l’app. Per cancellarli apri Impostazioni Android → App → Hidden Truth → Spazio di archiviazione → Cancella dati o Cancella spazio di archiviazione. Questa operazione elimina la partita locale.</p>
@@ -68,8 +68,12 @@
 <li><a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">Informativa sulla privacy di GitHub</a></li></ul>
 </section>
 <section id="purchases"><h2>Acquisti in-app</h2>
-<p>Il modello previsto offre il capitolo 1 gratuitamente e i capitoli 2 e 3 insieme con un acquisto una tantum. Le build fin qui distribuite non elaborano pagamenti o download Premium. Le build narrative di prova includono l’accesso ai capitoli senza addebiti.</p>
-<p>La build Android dedicata alla verifica di Google Play include Google Play Billing. Quando scegli Verifica Google Play nelle impostazioni, l’app chiede allo store il prezzo per il prodotto e se l’account Play in uso ha un acquisto attivo o in attesa per quel prodotto. Google gestisce queste richieste secondo le proprie condizioni e norme sulla privacy. L’app mostra l’esito, senza salvare la cronologia, comunicare token di acquisto allo sviluppatore, addebitare somme o concedere lo sblocco. Aggiorneremo l’informativa prima di attivare gli acquisti, la verifica server, il ripristino o i download Premium.</p>
+<p>Il capitolo 1 è gratuito. Nella build commerciale i capitoli 2 e 3 si acquistano insieme una sola volta tramite Google Play, senza abbonamento, pubblicità o account del gioco. La build narrativa di prova include tutti i capitoli gratuitamente. La build di sola verifica mostra prezzo e stato restituiti da Play. Le integrazioni della build commerciale diventano operative con l’attivazione del servizio e del prodotto.</p>
+<p>Google gestisce pagamento, ricevute, cronologia e account Play. Il gioco non riceve dettagli della carta né l’indirizzo dell’account Google. Quando ottieni, ripristini o rinnovi l’accesso, l’app trasmette via HTTPS al Worker il token di acquisto Play e un identificativo casuale dell’installazione. Il servizio verifica con Google prodotto e stato, riceve notifiche di variazione e può confermare l’acquisto. Usa questi dati per eseguire l’acquisto e consegnare i contenuti (art. 6, par. 1, lett. b GDPR), e per prevenire abusi e riconciliare revoche (lett. f). L’identificativo di installazione viene inserito nella licenza firmata. Per la revisione il servizio riceve un codice dedicato o la relativa licenza.</p>
+<p>Dopo il download iniziale, la licenza d’acquisto abilita 30 giorni offline con 7 giorni di tolleranza. Quando l’app torna online, può rinnovarla gratuitamente. Licenza, pack e identificativo restano nella memoria privata esclusa dal backup di gioco. Puoi rimuoverli cancellando i dati dell’app o disinstallandola. Questo non modifica l’acquisto conservato da Google.</p>
+<p>Cloudflare ospita il Worker, l’archivio privato dei contenuti R2 e il database D1. Il servizio non salva il token Play in chiaro, i salvataggi o l’email Google. Il database conserva l’hash dell’acquisto e il suo stato per 180 giorni dall’ultima verifica registrata, gli identificativi tecnici delle notifiche fino alla pulizia e i contatori di uso e sicurezza per circa due mesi. I codici dei revisori sono registrati come hash finché servono. Cloudflare elabora indirizzo IP e dati tecnici per instradamento, funzionamento e protezione dagli abusi. Per richieste di accesso o cancellazione usa il recapito privacy. Fornisci i soli riferimenti d’ordine necessari, evitando token o credenziali.</p>
+<ul class="resources"><li><a href="https://policies.google.com/privacy?hl=it">Norme sulla privacy di Google</a></li>
+<li><a href="https://www.cloudflare.com/privacypolicy/">Informativa sulla privacy di Cloudflare</a></li></ul>
 </section>
 <section id="children"><h2>Minori</h2>
 <p>Il gioco non chiede età, data di nascita o profili personali. Se sei un genitore o tutore e ritieni che dati personali di un minore siano stati inviati all’assistenza, scrivi al recapito privacy per chiederne la verifica o la cancellazione.</p>
